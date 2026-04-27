@@ -1,0 +1,16 @@
+{
+  "placeholderImages": [
+    {
+      "id": "hero-bg",
+      "description": "Financial abstract background",
+      "imageUrl": "https://picsum.photos/seed/tr1/1200/600",
+      "imageHint": "finance technology"
+    },
+    {
+      "id": "app-logo",
+      "description": "Abstract logo",
+      "imageUrl": "https://picsum.photos/seed/trlogo/200/200",
+      "imageHint": "blue logo"
+    }
+  ]
+}
